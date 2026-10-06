@@ -945,14 +945,14 @@ function Dashboard() {
       {/* リンク＆パス セクション */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
 
-        {/* SharePoint サイト（IR42） */}
+        {/* 学生アンケート結果（IRレポート） */}
         <a href="https://jumonjiuac.sharepoint.com/sites/IR42" target="_blank" rel="noopener noreferrer" className="group bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-blue-300 transition-all flex items-center gap-4 md:col-span-3">
           <div className="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 group-hover:scale-105 transition-transform shrink-0">
             <ExternalLink className="w-6 h-6" />
           </div>
           <div className="overflow-hidden">
-            <h3 className="text-base font-bold text-slate-800 truncate">SharePoint サイト（IR42）</h3>
-            <p className="text-xs text-slate-500 mt-1 truncate">SharePointサイトを開く</p>
+            <h3 className="text-base font-bold text-slate-800 truncate">学生アンケート結果（IRレポート）</h3>
+            <p className="text-xs text-slate-500 mt-1 truncate">IRレポートのページを開く</p>
           </div>
         </a>
 
