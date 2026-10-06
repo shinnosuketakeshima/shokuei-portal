@@ -944,7 +944,18 @@ function Dashboard() {
       
       {/* リンク＆パス セクション */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-        
+
+        {/* SharePoint サイト（IR42） */}
+        <a href="https://jumonjiuac.sharepoint.com/sites/IR42" target="_blank" rel="noopener noreferrer" className="group bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-blue-300 transition-all flex items-center gap-4 md:col-span-3">
+          <div className="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 group-hover:scale-105 transition-transform shrink-0">
+            <ExternalLink className="w-6 h-6" />
+          </div>
+          <div className="overflow-hidden">
+            <h3 className="text-base font-bold text-slate-800 truncate">SharePoint サイト（IR42）</h3>
+            <p className="text-xs text-slate-500 mt-1 truncate">SharePointサイトを開く</p>
+          </div>
+        </a>
+
         {/* 学科会計へのリンク */}
         <a href="https://jumonjiuac-my.sharepoint.com/:x:/g/personal/k-ishii_jumonji-u_ac_jp/IQCwMXUJnTZpQriCYgk_AH4XAa74PFVWGFN1pTNMM_MGQ-Y?e=ttsOfg" target="_blank" rel="noopener noreferrer" className="group bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-blue-300 transition-all flex items-center gap-4">
           <div className="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center text-emerald-600 group-hover:scale-105 transition-transform shrink-0">
