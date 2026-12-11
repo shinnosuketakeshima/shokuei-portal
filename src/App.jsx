@@ -1047,7 +1047,7 @@ function Dashboard() {
         </a>
 
         {/* 広報課 情報提供フォーム */}
-        <a href="https://forms.office.com/r/apnXDygHmG" target="_blank" rel="noopener noreferrer" className="group bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-teal-300 transition-all flex flex-col gap-3 md:col-span-3">
+        <a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=KArNRx7OekqPXaw3hs0WZnxSDqIWiC9Nkt390JtRRBJURTlWWU9BMkgwTjA3SzIzUUNYMFdKWlRaUC4u&route=shorturl" target="_blank" rel="noopener noreferrer" className="group bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-teal-300 transition-all flex flex-col gap-3 md:col-span-3">
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 bg-teal-50 rounded-xl flex items-center justify-center text-teal-600 group-hover:scale-105 transition-transform shrink-0">
               <Megaphone className="w-6 h-6" />
